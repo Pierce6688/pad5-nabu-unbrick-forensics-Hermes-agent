@@ -319,3 +319,8 @@ aria2c -x16 -s16 -k4M -o <file>.tgz <url> ; gzip -t <file>.tgz
 - 公開固件索引站——固件索引
 
 *以上所有錯誤碼、價格、門店記錄、固件雜湊與實驗結果均為 2026-10-18 → 2026-11-02 一手實測資料。*
+
+
+## 同系列其他案例
+
+**[three-ai-agents-tidy-a-tablet](https://github.com/Pierce6688/three-ai-agents-tidy-a-tablet)**——三個 AI 代理共用一台 MacBook，透過無線 ADB 遠端整理小米平板 7 Pro 桌面：4 頁亂糟糟重建成 2 頁清爽。實戰紀錄 + 可復現手冊（EN / 繁中 / 简中）。

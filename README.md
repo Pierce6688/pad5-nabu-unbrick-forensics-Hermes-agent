@@ -319,3 +319,8 @@ This case was executed by a **hardware novice** (the device owner) working with 
 - public firmware index sites — firmware index
 
 *All error codes, prices, store records, firmware hashes, and experiment results above are first-hand data from 2026-10-18 → 2026-11-02.*
+
+
+## More from this collection
+
+**[three-ai-agents-tidy-a-tablet](https://github.com/Pierce6688/three-ai-agents-tidy-a-tablet)** — three AI agents sharing one MacBook cooperated to tidy a Xiaomi Pad 7 Pro home screen remotely: 4 messy pages rebuilt into 2 clean ones over wireless ADB. Field report + reproducible playbook (EN / 繁中 / 简中).
